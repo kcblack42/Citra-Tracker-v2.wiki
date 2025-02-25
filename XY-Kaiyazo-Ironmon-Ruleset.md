@@ -1,0 +1,20 @@
+This is an alternate ruleset for Kaizo Ironmon, specifically created for gen 6 (XY in particular), focused on stream content (meaningful stream content, NOT lab farming) and decision points within a run.
+
+<html><body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+Base ruleset | The base ruleset of this is the "Kaizo-600" ruleset developed by myself and Jellisky previously, which has +1 mon to every trainer in the game, allows 600 BST mons to be used on fluctuating curve, and allows legendaries to appear in the wild.
+-- | --
+Held items | You are allowed to hold most non-healing items in the game, as long as you pick them up via item ball off of the ground (gift items are not allowed). However, because you get to hold items, so do opposing trainers, who get sensible items on all of their pokemon. Non-healing items that are still banned are Expert Belt, Muscle Band, Wise Glasses, Assault Vest, Focus Sash, and Focus Band.
+Stone evolutions | For mons that are stone evolutions, use of any TM acquired before the fifth gym is allowed (assuming 50% learn rate). The last point at which you can teach a non-gym TM to a stone mon is before Clement.
+Early Viola | You must fight Viola before entering route 22, unless you are pivoting. If you are pivoting on route 22, you *must* pivot after you fight the first trainer on that route. However, before Viola you may buy 5 potions in place of the valentines day sweet hearts from the girl in Camphrier Town.
+Early Grant | You must fight Grant before entering route 10 for the first time. You may go back to earlier routes to finish cleaning up, but you may not fight any trainers or get any items on route 10 before Grant is defeated.
+Monkey See, Monkey Don't | Imposter is locked to Ditto. Fuck that ability in particular.
+Poison Heal | You cannot poison yourself on wild mons with this ability, and the use of Toxic Orb is banned.
+Item Pool Dilution | There's a lot of absolute garbage in the XY item pool. Thus, you can trade Flutes, Fossils, Pretty Wings, and Mega Stones (in any combination) for items. To "trade" a mega stone, simply discard the item and then go and either buy or smash rocks until you find the item you need. If you are looking for any of the rock smash items, make sure you delete any additional items that you find. Note that none of these items can be purchased in any way, but can be gifted by an NPC. Additionally, Sketch cannot be taught via TM in this manner.Trading rates are as follows (subject to change):3 items - super potion5 items - ether (rock smash)6 items - teach one TM (only usable once, after Korrina)8 items - heart scale (rock smash)12 items - max ether (rock smash)15 items - hyper potion20 items - teach an additional TM (only usable once, after saving the world)
+Nature Rerolls | You are allowed to reroll the nature for a mon a limited number of times, until you get one without a minus in your primary offensive stat or a plus in the dump offensive stat.
+Route 7 Adjustments | Battle Chateau is banned, as is the trainer on the northern side of connecting cave until you are able to use Strength to clear the rocks.
+Mini Potion Mixing | Any 20hp potions that do not work as held items (Potion, Rage Candy Bar, etc) can be converted to Super Potions at the rate of 3:1 after Clemont. This can be done any number of times.
+
+<!--EndFragment-->
+</body>
+</html>
