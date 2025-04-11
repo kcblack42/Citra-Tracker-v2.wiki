@@ -1,7 +1,11 @@
 This is an alternate ruleset for Kaizo Ironmon, specifically created for gen 6 (XY in particular), focused on stream content (meaningful stream content, NOT lab farming) and decision points within a run. There's *a lot* of alterations to the base Kaizo ruleset, but generally speaking they all wash out and create a very similar experience to what already exists, but with a more varied gameplay loop that allows for more interesting gameplay and decisionmaking, ideally to allow player skill and agency to have more of a factor in any given ironmon run, which is something that is *sorely* lacking in kaizo (and harder) gameplay.
 
-Settings string (REQUIRES THE ALTERNATE RANDOMIZER THAT ALLOWS IMPOSTER LOCK AND SEVERAL OTHER QOL CHANGES):
+50% settings string (RECOMMENDED, REQUIRES THE ALTERNATE RANDOMIZER THAT ALLOWS IMPOSTER LOCK AND SEVERAL OTHER QOL CHANGES):
+321WRIEEnKKAo0CkAKRAAKeBhlESQEAFAACCQAuMgAAAAAiwhCI5ATkwogJCTIHBwIyFwUYIsIQiAAAAAAJUG9rZW1vbiBYfgKDkGImEPI=
+
+42% settings string (also requires the alternate rando):
 321WRIEEkKKAo0CkAKRAAKeBhlESQEAFAACCQAuMgAAAAAiwhCI3ATkwogJCTIHBwIyFwUYIsIQiAAAAAAJUG9rZW1vbiBYB2MFqS2MLEg=
+
 
 A link to the alternate randomizer: https://github.com/something-smart/ironmon-randomizer/releases/tag/v2.3
 
